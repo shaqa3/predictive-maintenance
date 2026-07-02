@@ -73,7 +73,7 @@ function ResponsiveScatter({
           cursor={{ strokeDasharray: '3 3' }}
           contentStyle={{ background: '#111725', border: '1px solid #2a3346', borderRadius: 8, color: '#e6ebf5' }}
           formatter={(value, name) =>
-            [Math.round(Number(value)), name === 'y' ? 'Predicted' : 'Actual'] as [number, string]
+            [Math.round(Number(value)), name] as [number, typeof name]
           }
           labelFormatter={() => ''}
         />
